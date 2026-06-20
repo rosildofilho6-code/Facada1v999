@@ -1457,6 +1457,6 @@ cf.BackgroundColor3 = Color3.fromRGB(15, 18, 25); cf.BorderSizePixel = 0; Instan
 local ct = Instance.new("TextLabel", cf); ct.BackgroundTransparency = 1; ct.Size = UDim2.new(1, -20, 0, 35); ct.Position = UDim2.new(0, 10, 0, 10)
 ct.Text = "📜 Creditos"; ct.TextColor3 = Color3.fromRGB(255, 255, 255); ct.Font = Enum.Font.GothamBold; ct.TextSize = 18; ct.TextXAlignment = Enum.TextXAlignment.Left
 local l1 = Instance.new("TextLabel", cf); l1.BackgroundTransparency = 1; l1.Size = UDim2.new(1, -20, 0, 25); l1.Position = UDim2.new(0, 10, 0, 55)
-l1.Text = "🎵 TikTok: @stoppedmenuhmzhhub"; l1.TextColor3 = Color3.fromRGB(255, 255, 255); l1.Font = Enum.Font.GothamMedium; l1.TextSize = 15; l1.TextXAlignment = Enum.TextXAlignment.Left
+l1.Text = "🎵 TikTok: @facadafps00"; l1.TextColor3 = Color3.fromRGB(255, 255, 255); l1.Font = Enum.Font.GothamMedium; l1.TextSize = 15; l1.TextXAlignment = Enum.TextXAlignment.Left
 local l2 = Instance.new("TextLabel", cf); l2.BackgroundTransparency = 1; l2.Size = UDim2.new(1, -20, 0, 25); l2.Position = UDim2.new(0, 10, 0, 85)
 l2.Text = "👤 Criado: facada"; l2.TextColor3 = Color3.fromRGB(255, 255, 255); l2.Font = Enum.Font.Gotham; l2.TextSize = 15; l2.TextXAlignment = Enum.TextXAlignment.Left
